@@ -1,4 +1,3 @@
-# Getting Started
 Before you can start using go-sdl2, you need to install the native version of SDL2.
 
 ## Linux
