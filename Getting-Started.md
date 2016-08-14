@@ -21,3 +21,12 @@ TODO
 
 # Step 2: Installing go-sdl2
 After we installed SDL2, we can proceed to installing go-sdl2.
+
+You can install go-sdl2 by running the following command:
+`go get -v github.com/veandco/go-sdl2/sdl`
+
+# Step 3: Running one of the examples
+Now to see if everything was installed correctly, let's try running one of the examples. Go to go-sdl2's `examples/gfx` directory and run:
+`go run gfx.go`
+
+The result should be a red triangle with noise background and a text on top-left corner that says "GFX Demo". If that's the case, you have successfully installed go-sdl2!
