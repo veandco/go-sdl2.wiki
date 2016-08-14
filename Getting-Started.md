@@ -29,4 +29,4 @@ You can install go-sdl2 by running the following command:
 Now to see if everything was installed correctly, let's try running one of the examples. Go to go-sdl2's `examples/gfx` directory and run:
 `go run gfx.go`
 
-The result should be a red triangle with noise background and a text on top-left corner that says "GFX Demo". If that's the case, you have successfully installed go-sdl2!
+If it manages to launch a window without a compile error, that means you have installed go-sdl2 successfully and ready to create your own go-sdl2 programs!
