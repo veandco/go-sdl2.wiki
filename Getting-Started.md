@@ -31,4 +31,4 @@ Now to see if everything was installed correctly, let's try running one of the e
 
 If it manages to launch a window without a compile&runtime errors, that means you have installed go-sdl2 successfully and ready to create your own go-sdl2 programs!
 
-_######TODO (suggestion): Lesson 2: Creating & handling window. Lesson 3: Basic shapes (circle, rect, etc)######_
+_TODO (suggestion): Lesson 2: Creating & handling window. Lesson 3: Basic shapes (circle, rect, etc)_
